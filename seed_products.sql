@@ -1,0 +1,47 @@
+-- Script de peuplement product_db
+-- A executer sur la base product_db (port 5432, user postgres / postgres)
+
+-- Electromenager
+INSERT INTO products (name, description, price, stock) VALUES
+('Refrigerateur Samsung 350L', 'Refrigerateur double battant, classe energetique A++', 285000.00, 12),
+('Congelateur LG 200L', 'Congelateur coffre, capacite 200 litres', 175000.00, 8),
+('Machine a laver Hisense 7kg', 'Lave-linge automatique, 7kg, 1000 tours/min', 195000.00, 10),
+('Climatiseur Midea 1.5CV', 'Climatiseur split, froid seul, 1.5CV', 165000.00, 15),
+('Climatiseur Nasco 2CV', 'Climatiseur split, froid/chaud, 2CV', 220000.00, 9),
+('Four micro-ondes Sharp 25L', 'Four micro-ondes a poser, 25 litres, grill inclus', 45000.00, 20),
+('Mixeur Moulinex', 'Mixeur plongeant 600W avec accessoires', 18000.00, 25),
+('Bouilloire electrique Binatone', 'Bouilloire 1.7L, arret automatique', 12000.00, 30),
+('Television LED Hisense 43 pouces', 'Smart TV 43 pouces, Full HD, Android TV', 165000.00, 14),
+('Television LED TCL 55 pouces', 'Smart TV 55 pouces, 4K UHD', 285000.00, 7),
+('Aspirateur Tefal', 'Aspirateur traineau 1800W avec sac', 55000.00, 11),
+('Fer a repasser Philips', 'Fer a repasser vapeur, semelle ceramique', 15000.00, 28),
+('Ventilateur sur pied Binatone', 'Ventilateur sur pied 16 pouces, 3 vitesses', 22000.00, 18),
+('Cuisiniere a gaz Maxima 4 feux', 'Cuisiniere a gaz 4 feux avec four', 95000.00, 10),
+('Refrigerateur Innova 150L', 'Refrigerateur 1 porte, compact, 150 litres', 125000.00, 13),
+('Decongelateur Sonik', 'Petit congelateur table-top, 60 litres', 65000.00, 9),
+('Blender Kenwood', 'Blender 1.5L, lames inox, 3 vitesses', 28000.00, 22),
+('Chauffe-eau electrique Ariston 50L', 'Chauffe-eau electrique a accumulation, 50 litres', 78000.00, 6),
+('Grille-pain Tefal', 'Grille-pain 2 fentes, 850W', 16000.00, 24),
+('Cafetiere Moulinex', 'Cafetiere filtre, 1.25L, 10 tasses', 21000.00, 19),
+
+-- Articles de sport
+('Ballon de football Adidas', 'Ballon officiel taille 5, match et entrainement', 18000.00, 35),
+('Ballon de basketball Spalding', 'Ballon basketball taille 7, usage exterieur', 22000.00, 28),
+('Maillot de football personnalisable', 'Maillot polyester respirant, toutes tailles', 9500.00, 50),
+('Chaussures de football Nike Mercurial', 'Chaussures a crampons, terrain synthetique', 45000.00, 16),
+('Chaussures de running Adidas', 'Chaussures de course, semelle amortissante', 38000.00, 20),
+('Survetement de sport complet', 'Ensemble veste et pantalon, polyester', 25000.00, 22),
+('Corde a sauter', 'Corde a sauter reglable avec poignees ergonomiques', 4500.00, 40),
+('Tapis de fitness/yoga', 'Tapis antiderapant 180x60cm, epaisseur 6mm', 12500.00, 30),
+('Haltere reglable 20kg (paire)', 'Paire d''halteres reglables avec disques amovibles', 55000.00, 14),
+('Banc de musculation pliable', 'Banc de musculation reglable, pliable', 85000.00, 8),
+('Velo d''appartement', 'Velo stationnaire avec ecran LCD et resistance reglable', 145000.00, 6),
+('Sac de boxe avec gants', 'Sac de frappe 1.2m avec gants de boxe inclus', 48000.00, 11),
+('Raquette de tennis Wilson', 'Raquette tennis adulte, cordage standard', 35000.00, 17),
+('Filet de volleyball', 'Filet reglementaire avec poteaux portables', 42000.00, 9),
+('Maillot de basketball NBA replique', 'Maillot sans manches, mesh respirant', 14000.00, 26),
+('Genouilleres de sport (paire)', 'Genouilleres de protection, neoprene', 6500.00, 33),
+('Gourde de sport 750ml', 'Gourde plastique sans BPA avec paille', 3500.00, 60),
+('Sac de sport polyvalent', 'Sac de sport 40L avec compartiment chaussures', 19500.00, 23),
+('Velo tout terrain VTT', 'VTT 26 pouces, cadre aluminium, 21 vitesses', 195000.00, 5),
+('Trampoline de jardin 3m', 'Trampoline avec filet de securite, diametre 3m', 165000.00, 4);
